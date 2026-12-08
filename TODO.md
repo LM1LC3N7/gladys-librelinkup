@@ -243,3 +243,4 @@ s: step, u: end, p: pending, f: forced, t: terms }` under a salted digest
   token (one login).
 - **Dates**: every date shown is UTC; `test/timezone.test.js` runs
   `test/app.test.js` again with TZ=Europe/Lisbon and TZ=Europe/Helsinki.
+- 2026-12-08 — Logo: permitted (nominative use); Libre logo from the header of https://www.freestyle.abbott/en-us/home.html (libre-logo-lg-360x172-r.png, no logo on librelinkup.com); https://www.abbott.com/en-us/online-terms-and-conditions forbids Abbott marks without written authorization except to identify the company's products or services; holder read there: Abbott Laboratories.

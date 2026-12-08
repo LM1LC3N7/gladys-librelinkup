@@ -171,3 +171,5 @@ the assistants and AI connected to Gladys (Google Home, Alexa, MCP...).
 - No history of the sensor (the graph of the last 12 hours) nor logbook
   read: only the latest measurement.
 - Never tested with a real account: see TODO.md in the repository.
+
+LibreLinkUp and its logo are trademarks of Abbott Laboratories. FreeStyle Libre and LibreView are also trademarks of Abbott Laboratories. This integration is unofficial and is not affiliated with, endorsed or sponsored by Abbott Laboratories.

@@ -92,3 +92,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+LibreLinkUp and its logo are trademarks of Abbott Laboratories. FreeStyle Libre and LibreView are also trademarks of Abbott Laboratories. This integration is unofficial and is not affiliated with, endorsed or sponsored by Abbott Laboratories.

@@ -190,3 +190,5 @@ notifications, Gladys Plus, et les assistants et IA reliés à Gladys
 - Ni l’historique du capteur (le graphique des 12 dernières heures) ni le
   journal ne sont lus : seulement la dernière mesure.
 - Jamais testée avec un vrai compte : voir TODO.md dans le dépôt.
+
+LibreLinkUp et son logo sont des marques d'Abbott Laboratories. FreeStyle Libre et LibreView sont aussi des marques d'Abbott Laboratories. Cette intégration est non officielle, sans lien avec Abbott Laboratories ni approuvée par Abbott Laboratories.

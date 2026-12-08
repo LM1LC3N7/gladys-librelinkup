@@ -40,8 +40,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-FreeStyle Libre, LibreLinkUp and LibreView are trademarks of Abbott; this
-integration is unofficial and not affiliated with Abbott.
+LibreLinkUp and its logo are trademarks of Abbott Laboratories. FreeStyle Libre and LibreView are also trademarks of Abbott Laboratories. This integration is unofficial and is not affiliated with, endorsed or sponsored by Abbott Laboratories.
 
 ## LM1LC3N7/gladys-invoxia
 
